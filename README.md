@@ -1,4 +1,4 @@
-# Urbanização na planície de inundação do rio Gravataí: análise da enchente de 2024
+# Urbanização na planície de inundação do rio Gravataí: análise da enchente de 2024 no Município de Gravataí
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NicolasTuszynsky/tcc-gravatai-enchente-2024/blob/main/TCC_Nicolas_Analise_Geoespacial_ANOTADO.ipynb)
 
